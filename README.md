@@ -8,7 +8,7 @@ Bazán Silva Miguel Alberto · Administración de Servicios de Internet · Grupo
 
 ## Prueba de envío por SMTP
 
-El [programa en Python](src/enviar_correo.py) usa SMTP con TLS para enviar el mensaje mediante Gmail. El cuerpo se edita en la [plantilla HTML](src/cuerpo-correo.html).
+El [programa en Python](src/enviar_correo.py) usa SMTP con TLS para enviar el mensaje mediante Gmail. El cuerpo se edita en la [plantilla HTML](src/cuerpo-correo.html). [Fragmentos comentados del programa](evidencias/smtp-codigo-comentado.png)
 
 Gmail aceptó el correo de prueba al profesor y el mensaje quedó en **Enviados** con el botón y el enlace al repositorio. [Captura de la terminal](evidencias/smtp-envio-aceptado-gmail.png) · [Correo en Enviados](evidencias/smtp-correo-html-enviados.png)
 
